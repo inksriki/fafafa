@@ -1,3 +1,7 @@
-User-agent:*
-Disallow: /image/
+User-agent: *
 Disallow: /admin/
+Allow: /image/
+
+Host: https://inksriki.github.io
+Sitemap: https://inksriki.github.io/fafafa/sitemap.xml
+Sitemap: https://inksriki.github.io/fafafa/sitemapimages.xml
